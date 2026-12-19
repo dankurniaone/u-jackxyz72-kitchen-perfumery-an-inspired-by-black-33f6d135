@@ -6,7 +6,7 @@
 
 Entry for the make.fun bounty [Kitchen Perfumery: An Inspired-By Black Opium Recipe](https://make.fun/bounty/u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135).
 
-A beginner DIY perfume recipe built on the public Black Opium notes: black coffee, vanilla, jasmine, orange blossom, pear, pink pepper, patchouli and cedar. Every scent is bought as a 10% dilution in perfumer's alcohol, so the whole 50 g batch weighs out in whole grams on an ordinary kitchen scale. The recipe covers mixing order, three weeks of maceration, and patch-test safety, in under 1000 characters.
+A beginner DIY perfume recipe built on the public Black Opium notes: black coffee, vanilla, jasmine, orange blossom, pear, pink pepper, patchouli and cedar. It makes a 40 g batch at 20% scent strength from real materials (coffee CO2 extract, vanilla, jasmine and orange blossom absolutes, a pear accord, and pink pepper, patchouli and cedarwood essential oils) in perfumer's alcohol. Amounts run in 0.2 g steps for a 0.1 g scale. Mixing order, three weeks of maceration plus a week of rest, and patch-test safety all fit in under 1000 characters.
 
 ## Run
 
